@@ -202,6 +202,15 @@ require("lazy").setup({
 		},
 	},
 
+	{
+		"karb94/neoscroll.nvim",
+		opts = {
+			easing = "quadratic",
+			hide_cursor = true,
+			duration_multiplier = 1.0,
+		},
+	},
+
 	{ -- twilight for dimming unfocused text
 		"folke/twilight.nvim",
 		config = function()

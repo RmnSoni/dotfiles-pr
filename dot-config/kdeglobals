@@ -1,5 +1,17 @@
 [General]
+;BackgroundNormal=#101119
+;ColorScheme=BreezeDark
+;ColorSchemeHash=
+;ForegroundNormal=#f2f2f0
+;Name=Breeze Dark
+;Theme=breeze-dark
+;widgetStyle=Breeze
 TerminalApplication=kitty
+fixed=MonaspiceNe Nerd Font,10,-1,5,50,0,0,0,0,0
+font=MonaspiceNe Nerd Font,10,-1,5,50,0,0,0,0,0
+menuFont=MonaspiceNe Nerd Font,10,-1,5,50,0,0,0,0,0
+smallestReadableFont=MonaspiceNe Nerd Font,8,-1,5,50,0,0,0,0,0
+toolBarFont=MonaspiceNe Nerd Font,10,-1,5,50,0,0,0,0,0
 
 [KFileDialog Settings]
 Allow Expansion=false

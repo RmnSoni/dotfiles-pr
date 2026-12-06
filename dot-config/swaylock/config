@@ -1,0 +1,5 @@
+# Background: #161722 at 75% opacity
+color=161722bf
+
+# Completely hide password indicator
+no-unlock-indicator

@@ -57,7 +57,7 @@
 	},
 
 	"custom/killwindow": {
-		"format": "[X]",
+		"format": "[x]",
 		"tooltip": true,
 		"tooltip-text": "Close active window",
 		"on-click": "niri msg action close-window"

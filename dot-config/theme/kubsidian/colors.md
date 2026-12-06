@@ -7,8 +7,8 @@ Monochrome · Terminal · Industrial · Muted
 | Name | Hex |
 |---|---|
 | Void | #09090C |
-| Base | #101119 |
-| Surface | #161722 |
+| Base | #161722 |
+| Surface | #313242 |
 | Elevated | #9292A8 |
 
 ## Borders

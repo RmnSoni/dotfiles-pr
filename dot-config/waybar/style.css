@@ -13,21 +13,21 @@
 @define-color mauve #cba6f7;
 
 * {
-	font-family: "Hasklug Nerd Font Propo", monospace;
+	font-family: "MonaspiceNe Nerd Font Propo", monospace;
 	font-weight: bold;
 	font-size: 13px;
 	color: @textprim;
 }
 
 window#waybar {
-	background-color: #09090cd9;
+	background-color: #09090ca6;
 	color: #f2f2f0;
 	transition-property: background-color;
 	transition-duration: .5s;
 }
 
 tooltip {
-	background-color: #09090cd9;
+	background-color: #09090ca6;
 	color: #f2f2f0;
 	border-radius: 0px;
 }
@@ -39,7 +39,7 @@ button {
 }
 
 menu {
-	background-color: #09090cd9;
+	background-color: #09090ca6;
 	border-radius: 0px;
 }
 

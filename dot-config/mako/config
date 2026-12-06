@@ -8,7 +8,7 @@ on-notify=exec paplay /usr/share/sounds/freedesktop/stereo/message-new-instant.o
 
 # Visual
 
-font=Hasklug Nerd Font Propo 13
+font=MonaspiceNe Nerd Font 13
 background-color=#09090CD9
 text-color=#F2F2F0
 border-color=#F2F2F0

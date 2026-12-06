@@ -1,5 +1,3 @@
-
-
 # ─────────────────────────────────────────────
 # STARSHIP CONFIGURATION
 # ─────────────────────────────────────────────
@@ -7,19 +5,20 @@
 add_newline = false
 
 format = """
-[](#3b4252)\
+[┌──](#f2f2f0)\
+[┤](#f2f2f0)\
 $username\
-[](bg:#434c5e fg:#3b4252)\
+[─](#f2f2f0)\
 $hostname\
-[](bg:#5e81ac fg:#434c5e)\
+[─](#f2f2f0)\
 $directory\
-[](bg:#4c566a fg:#5e81ac)\
 $git_branch\
 $git_status\
-[](bg:#3b4252 fg:#4c566a)\
 $cmd_duration\
-[](#3b4252)\
+$time\
+[├──┐](#f2f2f0)\
 $line_break\
+[└─────┤](#f2f2f0)\
 $character"""
 
 # ─────────────────────────────────────────────
@@ -28,8 +27,8 @@ $character"""
 
 [username]
 show_always = true
-style_user = "bg:#3b4252 fg:#f2f2f0 bold"
-style_root = "bg:#3b4252 fg:#b98d99 bold"
+style_user = "bg:#313242 fg:#829dbb bold"
+style_root = "bg:#313242 fg:#b98d99 bold"
 format = "[ $user ]($style)"
 
 # ─────────────────────────────────────────────
@@ -38,37 +37,38 @@ format = "[ $user ]($style)"
 
 [hostname]
 ssh_only = false
-format = "[ $hostname ](bg:#434c5e fg:#f2f2f0 bold)"
-style = "bg:#434c5e fg:#f2f2f0"
+format = "[ $hostname ](bg:#313242 fg:#7fa6a2 bold)"
+style = "bg:#515660 fg:#f2f2f0"
 
 # ─────────────────────────────────────────────
 # DIRECTORY
 # ─────────────────────────────────────────────
 
 [directory]
-style = "bg:#5e81ac fg:#f2f2f0 bold"
+style = "bg:#3a404a fg:#f2f2f0 bold"
 format = "[ $path ]($style)"
 truncation_length = 3
 truncation_symbol = "…/"
 read_only = " "
-read_only_style = "bg:#5e81ac fg:#bf616a"
+read_only_style = "bg:#3a404a fg:#bf616a"
 
 # ─────────────────────────────────────────────
 # GIT BRANCH
 # ─────────────────────────────────────────────
 
 [git_branch]
-symbol = " "
-style = "bg:#4c566a fg:#a3be8c bold"
-format = "[ $symbol$branch ]($style)"
+#show_always = true
+symbol = ""
+style = "bg:#3a404a fg:#a3be8c bold"
+format = "[─](#f2f2f0)[ $symbol $branch ]($style)"
 
 # ─────────────────────────────────────────────
 # GIT STATUS
 # ─────────────────────────────────────────────
 
 [git_status]
-style = "bg:#4c566a fg:#ebcb8b bold"
-format = "[$all_status$ahead_behind ]($style)"
+style = "bg:#3a404a fg:#ebcb8b bold"
+format = "[$all_status$ahead_behind]($style)"
 
 conflicted = "=${count} "
 ahead = "⇡${count} "
@@ -86,10 +86,11 @@ deleted = "✘${count} "
 # ─────────────────────────────────────────────
 
 [cmd_duration]
+#show_always = true
 min_time = 500
 show_milliseconds = false
-style = "bg:#3b4252 fg:#b68e73 bold"
-format = "[  $duration ]($style)"
+style = "bg:#3a404a fg:#b68e73 bold"
+format = "[─](#f2f2f0)[  $duration ]($style)"
 
 # ─────────────────────────────────────────────
 # PROMPT SYMBOL
@@ -102,6 +103,15 @@ vimcmd_symbol = "[❮](bold #81a1c1)"
 vimcmd_replace_one_symbol = "[❮](bold #b48ead)"
 vimcmd_replace_symbol = "[❮](bold #b48ead)"
 vimcmd_visual_symbol = "[❮](bold #ebcb8b)"
+
+# ─────────────────────────────────────────────
+# CLOCK
+# ─────────────────────────────────────────────
+
+[time]
+disabled = false
+format = "[─](#f2f2f0)[  $time ](bg:#313242 fg:#a092b5)"
+time_format = "%H:%M:%S"
 
 # ─────────────────────────────────────────────
 # DISABLE UNUSED MODULES
