@@ -107,6 +107,36 @@ applied consistently to kitty, fuzzel, mako, waybar, starship, niri's focus ring
 | `lid-sleep-toggle.sh` | Toggle lid-suspend inhibition + waybar state module. |
 | `powerprofileicon.sh` | Waybar module showing the active power profile. |
 
+## Screenshots to capture
+
+`Print` / `Ctrl+Print` / `Alt+Print` in niri already save PNGs to
+`~/Pictures/Screenshots/` — these are the shots that show the setup best. Store them in a
+`screenshots/` folder and embed them as a gallery at the top of this README.
+
+- [ ] **Desktop at rest** — a typical working session: kitty and browser in separate
+      columns, waybar on top, wallpaper, focus ring visible. The hero/front-page image.
+- [ ] **Workspace overview** — `Mod+O`: the zoomed-out grid of every workspace at once.
+- [ ] **Sticky-notes workspace** — run `sticky.sh`: the 2×2 tmux grid with the three nvim
+      note panes (open / reminders / ideas) and Taskwarrior. The note-taking workflow in
+      one image.
+- [ ] **Markdown writing mode** — a note in Neovim with the live rendered preview floating
+      over it (render-markdown) and the word count visible in the status line.
+- [ ] **Zotero picker** — `<leader>sz` (`Telescope zotero`) fuzzy-searching the
+      bibliography. Research-workflow proof.
+- [ ] **LaTeX loop** — a `.tex` buffer beside its compiled PDF in zathura
+      (vimtex + latexmk), cursor-linked.
+- [ ] **Dictionary popup** — `Mod+D`: the floating sdcv lookup window.
+- [ ] **fuzzel menus** — the app launcher plus one `--dmenu` script window (audio output
+      `Mod+Shift+O` or the display menu) so the consistent Kubsidian styling shows.
+- [ ] **OSD bar** — an `osd-bar.sh` ASCII volume or brightness bar caught on screen via
+      mako.
+- [ ] **Hotkey overlay** — `Mod+Shift+/`: the whole keymap rendered by niri in one shot;
+      shows keyboard-first discoverability.
+- [ ] **Theme close-up** — terminal with fastfetch + the boxed starship prompt; optionally
+      next to the swatch table from `dot-config/theme/kubsidian/terminal-ansi.md`.
+- [ ] **One shot per machine** — the laptop-only setup and the docked 1440p setup
+      (kanshi profiles). Direct evidence the same config runs across devices.
+
 ## Install
 
 Requires: `git`, `stow`, and the packages for your components (niri, waybar, fuzzel, kitty,
